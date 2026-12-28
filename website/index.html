@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-PT" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Havana Rolls: cinnamon rolls feitos à mão em Faro</title>
+<meta name="description" content="Cinnamon rolls doces, vegan e salgados, feitos à mão em Faro. Quarta a domingo, das 10h30 às 18h30, na Rua Aboim Ascensão 49.">
+<meta name="robots" content="noindex">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#0c3d38">
+<link rel="icon" href="/assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/js/app.js" defer></script>
+</head>
+<body>
+<header>
+  <p class="demo" data-en="This is a demo website, made as a preview.">Este é um site de demonstração.</p>
+  <div class="bar wrap">
+    <a class="brand" href="/inicio"><img src="/assets/img/logo.webp" width="478" height="200" alt="Havana Rolls"></a>
+    <nav id="nav">
+      <a href="/sabores" data-en="Flavours">Sabores</a>
+      <a href="/king-roll">King Roll</a>
+      <a href="/casa" data-en="Our place">A casa</a>
+      <a href="/opinioes" data-en="Reviews">Opiniões</a>
+      <a href="/visitar" data-en="Visit us">Visitar</a>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="cart" id="cart" href="/caixa"><span data-en="Box">Caixa</span><b id="count">0</b></a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap hero-text">
+    <h1 data-en="The city of Faro just got sweeter">A cidade de Faro ficou mais doce</h1>
+    <p class="lead" data-en="Handmade cinnamon rolls: sweet, vegan and savoury.">Cinnamon rolls feitos à mão: doces, vegan e salgados.</p>
+    <div class="actions">
+      <a class="btn" href="/sabores" data-en="Choose your rolls">Escolher os meus rolls</a>
+      <p class="status" data-status></p>
+    </div>
+  </div>
+  <div class="ramp" aria-hidden="true">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+      <path class="b1" d="M100 0Q50 100 0 100V200H100z"/><path class="b2" d="M100 0Q50 100 0 100V200H100z"/><path class="b3" d="M100 0Q50 100 0 100V200H100z"/><path class="b4" d="M100 0Q50 100 0 100V200H100z"/>
+    </svg>
+    <div class="rolls">
+      <div class="x"><div class="y"><img src="/assets/img/r-pistacio.webp" srcset="/assets/img/r-pistacio-s.webp 240w, /assets/img/r-pistacio.webp 480w" sizes="(max-width:900px) 80px, 196px" alt=""></div></div>
+      <div class="x"><div class="y"><img src="/assets/img/r-morango.webp" srcset="/assets/img/r-morango-s.webp 240w, /assets/img/r-morango.webp 480w" sizes="(max-width:900px) 80px, 196px" alt=""></div></div>
+      <div class="x"><div class="y"><img src="/assets/img/r-nutella.webp" srcset="/assets/img/r-nutella-s.webp 240w, /assets/img/r-nutella.webp 480w" sizes="(max-width:900px) 80px, 196px" alt=""></div></div>
+      <div class="x"><div class="y"><img src="/assets/img/r-vegan.webp" srcset="/assets/img/r-vegan-s.webp 240w, /assets/img/r-vegan.webp 480w" sizes="(max-width:900px) 80px, 196px" alt=""></div></div>
+      <div class="x big"><div class="y"><img loading="lazy" src="/assets/img/r-original.webp" srcset="/assets/img/r-original-s.webp 240w, /assets/img/r-original.webp 480w" sizes="196px" alt=""></div></div>
+      <div class="x big"><div class="y"><img loading="lazy" src="/assets/img/r-biscoff.webp" srcset="/assets/img/r-biscoff-s.webp 240w, /assets/img/r-biscoff.webp 480w" sizes="196px" alt=""></div></div>
+      <div class="x big"><div class="y"><img loading="lazy" src="/assets/img/r-vermelho.webp" srcset="/assets/img/r-vermelho-s.webp 240w, /assets/img/r-vermelho.webp 480w" sizes="196px" alt=""></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sabores" id="sabores">
+  <div class="wrap">
+    <div class="sab-head">
+      <h2 data-en="Which roll is yours?">Qual é o teu roll?</h2>
+      <div class="filters" role="group" aria-label="Filtrar / Filter">
+        <button type="button" data-f="all" aria-pressed="true" data-en="All">Todos</button>
+        <button type="button" data-f="doce" aria-pressed="false" data-en="Sweet">Doces</button>
+        <button type="button" data-f="vegan" aria-pressed="false">Vegan</button>
+        <button type="button" data-f="salgado" aria-pressed="false" data-en="Savoury">Salgados</button>
+      </div>
+    </div>
+    <ul class="arches" id="arches"></ul>
+  </div>
+</section>
+
+<section class="salg">
+  <img loading="lazy" src="/assets/img/salgados.webp" srcset="/assets/img/salgados-s.webp 900w, /assets/img/salgados.webp 1600w" sizes="(max-width:900px) 72vw, 66vw" width="1600" height="900" alt="Dois rolls salgados, nas mãos, diante de folhas verdes">
+  <div>
+    <h2 data-en="They come savoury too">Também os há salgados</h2>
+    <p data-en="Bacon and cheddar, cheese and garlic, roast chicken and brie. A light lunch in one roll.">Bacon e cheddar, queijo e alho, frango assado e brie. Um almoço leve num só roll.</p>
+    <a class="btn" href="/sabores" data-go="salgado" data-en="See the savoury rolls">Ver os salgados</a>
+  </div>
+</section>
+
+<section class="caixa" id="caixa">
+  <div class="wrap">
+    <div class="cx-left">
+      <h2 data-en="Fill your box">Enche a tua caixa</h2>
+      <div class="box" id="box"></div>
+      <p class="boxmsg" id="boxmsg" role="status"></p>
+      <div class="tray-head">
+        <p class="mouse" data-en="Tap a roll or drag it into the box. Tap it in the box to take it out.">Toca num roll ou arrasta-o para a caixa. Toca nele na caixa para o tirar.</p>
+        <p class="touch" data-en="Tap a roll to put it in the box. Tap it in the box to take it out.">Toca num roll para o pôr na caixa. Toca nele na caixa para o tirar.</p>
+        <div class="tray-btns"><button class="btn line" type="button" id="surprise" data-en="Surprise me">Surpreende-me</button><button class="btn line" type="button" id="clear" data-en="Empty the box" hidden>Esvaziar</button></div>
+      </div>
+      <div class="tray" id="tray" role="group" aria-label="Rolls"></div>
+    </div>
+    <form class="order" id="order">
+      <h3 data-en="Your order">A tua encomenda</h3>
+      <ul id="lines"></ul>
+      <p class="est" id="est"></p>
+      <fieldset><legend data-en="Pick-up day">Dia para levantar</legend><div class="days" id="days"></div></fieldset>
+      <label for="hour" data-en="Time">Hora</label>
+      <select id="hour"></select>
+      <div class="send">
+        <a class="btn" id="sms" href="sms:+351964587894" data-en="Send by SMS">Enviar por SMS</a>
+        <a class="btn line" id="mail" href="mailto:geral@havanarolls.pt" data-en="Send by email">Enviar por email</a>
+      </div>
+      <p class="hint" id="hint" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="king" id="king-roll">
+  <div class="king-pic">
+    <img loading="lazy" src="/assets/img/king.webp" width="960" height="590" alt="King Roll nas mãos do pasteleiro">
+    <p class="ruler"><span>18 cm</span></p>
+  </div>
+  <div class="king-txt">
+    <h2 data-en="King Roll, for a whole table">King Roll, para a mesa toda</h2>
+    <p data-en="Made to order, in four flavours. Choose one and it joins your order.">Feito por encomenda, em quatro sabores. Escolhe um e ele junta-se à tua encomenda.</p>
+    <div class="kings" id="kings"></div>
+    <p class="hint" id="king-hint" role="status"></p>
+  </div>
+</section>
+
+<section class="casa" id="casa">
+  <div class="wrap casa-in">
+    <img loading="lazy" class="rv" src="/assets/img/casal.webp" width="533" height="710" alt="Os fundadores da Havana Rolls ao balcão">
+    <div>
+      <h2 data-en="Faro’s first pastry shop just for cinnamon rolls">A primeira pastelaria de Faro só para cinnamon rolls</h2>
+      <p data-en="Daniela Hernández and David Silva opened Havana Rolls in 2025. The dough rests slowly for 12 hours, the rolls are made every day, and new flavours arrive every month.">Daniela Hernández e David Silva abriram a Havana Rolls em 2025. A massa fermenta devagar, durante 12 horas, os rolls são feitos todos os dias e há sabores novos todos os meses.</p>
+      <blockquote><p data-en="“We want everyone who walks into Havana Rolls to feel the same thing we felt when we created it: happiness.”">“Queremos que quem entra na Havana Rolls sinta o mesmo que nós sentimos quando a criámos: felicidade.”</p><footer>David</footer></blockquote>
+    </div>
+  </div>
+  <div class="film" aria-hidden="true"><div class="reel" id="reel">
+    <img loading="lazy" src="/assets/img/g6.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g7.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g4.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g5.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g8.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g2.webp" width="560" height="840" alt=""><img loading="lazy" src="/assets/img/g3.webp" width="560" height="840" alt="">
+  </div></div>
+</section>
+
+<section class="ops" id="opinioes">
+  <svg class="hill" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="b1" d="M0 0Q50 70 100 70V200H0z"/><path class="h2" d="M0 14Q50 84 100 84V200H0z"/><path class="h3" d="M0 28Q50 98 100 98V200H0z"/></svg>
+  <div class="wrap ops-head">
+    <h2 data-en="5.0 on Google, from 261 reviews">5,0 no Google, em 261 avaliações</h2>
+    <button class="hold" type="button" id="hold" aria-pressed="false" aria-label="Parar o movimento / Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button>
+  </div>
+  <div class="stream" id="stream" role="group" aria-label="Google reviews" lang="en"><div class="track" id="track">
+    <figure><img loading="lazy" src="/assets/img/r-pistacio-s.webp" width="240" height="240" alt=""><figcaption>Lizzie Dizzy<span data-en="Google review">Avaliação no Google</span></figcaption><blockquote>You have to come and try their delicious rolls!! Blows my mind I never had savory roll and I absolutely love it!! My husband and me we have the bacon and cheddar cheese and sweet ones the original and the pistachio one!! I hope I could try all the flavors!! The service was excellent and the atmosphere was cozy and very nice</blockquote></figure>
+    <figure><img loading="lazy" src="/assets/img/r-vegan-s.webp" width="240" height="240" alt=""><figcaption>Elise Watkins<span data-en="Google review">Avaliação no Google</span></figcaption><blockquote>Best cinnamon rolls I've ever had!! We went for about 10 past 11 when they just opened. The rolls were fresh and still warm!! We had a classic one and pistachio. They had a range of other flavoured ones (we had hoped to go back but unfortunately they were closed on our remaining days in the city).</blockquote></figure>
+    <figure class="short"><img loading="lazy" src="/assets/img/r-morango-s.webp" width="240" height="240" alt=""><figcaption>Denisa Tudorache<span data-en="Google review">Avaliação no Google</span></figcaption><blockquote>Amazing tasty rolls with abundant toppings, good quality coffee and such heart warming service! The place has a good vibe, is warm and the staff is very welcoming and friendly. A perfect place for a chill time in Faro! ❤️</blockquote></figure>
+    <figure class="short"><img loading="lazy" src="/assets/img/r-frosting-s.webp" width="240" height="240" alt=""><figcaption>Aysha Arshad<span data-en="Google review">Avaliação no Google</span></figcaption><blockquote>Best cinnamon rolls I’ve ever tasted. We have been to faro twice in the last year and made sure to visit both times as they’re so good. The cafe is really lovely to sit in as well, we are looking forward to coming back soon.</blockquote></figure>
+    <figure class="short"><img loading="lazy" src="/assets/img/r-maca-s.webp" width="240" height="240" alt=""><figcaption>Movidijus2012<span data-en="Google review">Avaliação no Google</span></figcaption><blockquote>It's a cosy and bright place. Buns and coffee were good. Rolls at first glance look dry, but definatly are not :)  overall recommending to try. Will be back to try different flavors :)</blockquote></figure>
+  </div></div>
+</section>
+</main>
+
+<footer class="site" id="visitar">
+  <div class="road" aria-hidden="true"><img loading="lazy" src="/assets/img/carro.webp" width="222" height="200" alt=""></div>
+  <div class="wrap visit">
+    <img loading="lazy" class="shop rv" src="/assets/img/g1.webp" width="800" height="1200" alt="Fachada azul da Havana Rolls, na Rua Aboim Ascensão">
+    <div>
+      <h2 data-en="Wednesday to Sunday, 10:30 to 18:30">Quarta a domingo, das 10h30 às 18h30</h2>
+      <p class="status" data-status></p>
+      <ol class="week" id="week"></ol>
+      <div class="cols">
+        <address>Rua Aboim Ascensão 49, R/C<br>8000-131 Faro<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=37.0214303,-7.9357138" target="_blank" rel="noopener" data-en="Get directions">Como chegar</a></address>
+        <p><a href="tel:+351964587894">964 587 894</a><br><small data-en="Call to the national mobile network">Chamada para a rede móvel nacional</small><br><a href="mailto:geral@havanarolls.pt">geral@havanarolls.pt</a></p>
+        <p><a href="https://www.ubereats.com/pt/store/havana-rolls-faro/PrtxT5-iX1SW6oMiM7eLNw" target="_blank" rel="noopener" data-en="Delivery with Uber Eats">Entrega pela Uber Eats</a><br><a href="https://www.instagram.com/havanarolls/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/havanarolls.faro" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="slogan" lang="en">Stay Spicy. Keep Rolling.</p>
+  <div class="wrap legal"><p>© 2026 Havana Rolls</p><p><a href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener" data-en="Complaints book">Livro de reclamações</a></p></div>
+</footer>
+</body>
+</html>
