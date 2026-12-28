@@ -26,10 +26,10 @@ const KINGS = [['Original', 'Original'], ['Nutella', 'Nutella'], ['Pistácio', '
 const T = {
   pt: { open: 'Aberto agora, até às 18h30', closed: 'Fechado agora. Abre ', today: 'hoje', tomorrow: 'amanhã', at: ' às 10h30', days: ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'], long: ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'],
     empty: 'A caixa ainda está vazia.', per: 'Na loja, cada roll custa entre 3,50 € e 4,50 €.', est: (a, b) => `Rolls: entre ${a} € e ${b} €, a confirmar na loja.`, king: 'King Roll: preço a combinar.', full: 'A encomenda leva até 12 rolls. Tira um para trocar.', choose: 'Escolhe um roll aqui em baixo.', put: 'Pôr na caixa', inbox: 'Na caixa: ', need: 'Escolhe primeiro pelo menos um roll.', added: n => `King Roll ${n} na tua encomenda.`,
-    msg: (l, d, h) => `Olá, Havana Rolls! Queria encomendar:\n${l}\nPara levantar: ${d}, às ${h}.\nNome: `, subj: 'Encomenda de rolls', add: 'Pôr na caixa: ', rem: 'Tirar da caixa: ', slot: 'Lugar vazio', less: 'Menos um: ', more: 'Mais um: ', title: 'Havana Rolls: cinnamon rolls feitos à mão em Faro' },
+    msg: (l, d, h) => `Olá, Havana Rolls! Queria encomendar:\n${l}\nPara levantar: ${d}, às ${h}.\nNome: `, add: 'Pôr na caixa: ', rem: 'Tirar da caixa: ', slot: 'Lugar vazio', less: 'Menos um: ', more: 'Mais um: ', title: 'Havana Rolls: cinnamon rolls feitos à mão em Faro' },
   en: { open: 'Open now, until 18:30', closed: 'Closed now. Opens ', today: 'today', tomorrow: 'tomorrow', at: ' at 10:30', days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], long: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     empty: 'Your box is still empty.', per: 'In the shop, each roll costs between €3.50 and €4.50.', est: (a, b) => `Rolls: between €${a} and €${b}, to be confirmed in the shop.`, king: 'King Roll: price on request.', full: 'An order holds up to 12 rolls. Take one out to swap it.', choose: 'Pick a roll from below.', put: 'Add to box', inbox: 'In the box: ', need: 'Choose at least one roll first.', added: n => `King Roll ${n} is in your order.`,
-    msg: (l, d, h) => `Hello Havana Rolls! I would like to order:\n${l}\nPick-up: ${d}, at ${h}.\nName: `, subj: 'Roll order', add: 'Add to the box: ', rem: 'Take out of the box: ', slot: 'Empty space', less: 'One less: ', more: 'One more: ', title: 'Havana Rolls: handmade cinnamon rolls in Faro' }
+    msg: (l, d, h) => `Hello Havana Rolls! I would like to order:\n${l}\nPick-up: ${d}, at ${h}.\nName: `, add: 'Add to the box: ', rem: 'Take out of the box: ', slot: 'Empty space', less: 'One less: ', more: 'One more: ', title: 'Havana Rolls: handmade cinnamon rolls in Faro' }
 };
 const t = () => T[lang], L = a => a[lang === 'en' ? 1 : 0];
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
@@ -208,10 +208,10 @@ function links() {
   const l = [...Object.keys(count).map(i => `${count[i]} x ${L(byId[i].name)}`), ...kings.map(k => '1 x King Roll ' + L(KINGS[k]))].join('\n');
   const x = days[pick].d, d = `${t().long[x.getUTCDay()]} ${x.getUTCDate()}/${x.getUTCMonth() + 1}`;
   const m = encodeURIComponent(t().msg(l, d, $('#hour').value));
+  $('#wa').href = 'https://wa.me/351964587894?text=' + m;
   $('#sms').href = 'sms:+351964587894?&body=' + m;
-  $('#mail').href = `mailto:geral@havanarolls.pt?subject=${encodeURIComponent(t().subj)}&body=${m}`;
 }
-['#sms', '#mail'].forEach(s => $(s).addEventListener('click', e => { if (!box.length && !kings.length) { e.preventDefault(); hint(t().need); } }));
+['#wa', '#sms'].forEach(s => $(s).addEventListener('click', e => { if (!box.length && !kings.length) { e.preventDefault(); hint(t().need); } }));
 $('#order').onsubmit = e => e.preventDefault();
 
 /* ---- language ---- */
